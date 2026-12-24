@@ -1,5 +1,5 @@
 {
- "v": 1798137979,
+ "v": 1798138453,
  "files": {
   "content.json": "64595c43a1f5f90cc9d2813019069d2ebba0600b37701467361c48ee72212ec5",
   "films/alice.mp4": "9d50cb7c0720d95c7c1aea977983424179eda60eb43d990e9d1383213ac873c9",
@@ -29,6 +29,7 @@
   "films/lthu.mp4": "4559ba7374dc9aa771724b311db1d09767bc21278aa6286d424c9d1af82c76d5",
   "films/ltue.jpg": "3a9a465c6fd5446dcd80745fbb96fb5a106439bd7173600e94aa331f5debe86d",
   "films/ltue.mp4": "8a6f27f74e5fe7aa0b4f4e99517618ebb0f6ca7e29da63c8f898cef19c41563e",
+  "films/mfri.mp4": "1f54fc8334f5e0a0e95e1ad1ebd8d0ce64780c432cd46c9da1661eeaabce9371",
   "films/mon.jpg": "2d6685e47e92c33c7f44365aacb3459a25ca3508af8740866fce36a34a4ad7e8",
   "films/mon.mp4": "7d29c7e2e8eaceef6451ca80e46288cb5e8daed7f53d880c87144fd94afea61d",
   "films/pal2.jpg": "f75025ac9b16f056bed93243020240849ab5e7dcf98e896e2c43ae87735f85ba",
@@ -49,6 +50,6 @@
   "films/twed.jpg": "61e81618bbbf16cecceea2be810242fdd150d2a8d65f17c4d0c41f3d1dcc9183",
   "films/wed.jpg": "61a811645bea030f86c18487e4f5d9e361d600838e285fd889501fe3f591f9ff",
   "films/wed.mp4": "eed10bde79be2bad6d660f57846647f4e56d774090a907bb678ce2468b13c2a8",
-  "index.html": "45ba39a723201c030b4b347d4d6dc90f5737a395b183e87e0ffdfd70e6228018"
+  "index.html": "7ef3f7acaeb8a0fb3633ffe9eef9cebb0c7db2d5aed9fdcdc79b80f6d0504897"
  }
 }
