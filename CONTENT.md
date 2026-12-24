@@ -2,7 +2,11 @@
 
 Add one entry per date to `days` in `content.json`, run `python3 check.py`, then commit and push. The frame picks it up within 20 minutes. Never remove the first week (Dec 25 to 31, 2026): it stands in if a date is missing.
 
-Write plainly. Every fact, price and link has to be checked against its source the same day. No long dashes, no surnames, no addresses.
+Write plainly, the way a person talks. Every fact, price and link has to be checked against its source the same day. No long dashes, no surnames, no addresses, no towns. Say what happened and why it is funny or useful, without jokes that need explaining.
+
+Do not repeat a topic, reel, chess idea or fact that is already in `content.json`. If there is feedback, let it steer the choices: cheaper reels if he asked for cheaper, harder chess tips if he found them easy. The newest feedback counts most.
+
+Friday is always in Luke's own words. Take the first line of `thoughts.txt`, use it as it is, and delete that line. If the file is empty, leave Friday out: the first week's thought stands in. Never make one up.
 
 | Day | id | Show | What goes in |
 |---|---|---|---|
@@ -10,7 +14,7 @@ Write plainly. Every fact, price and link has to be checked against its source t
 | Tue | `tue` | Fly Reel Deal | a real antique fly reel on sale that day. `h` maker and model, `p`, `price`, `from`, `url`, `photos` (links to the seller's own pictures) |
 | Wed | `wed` | Chess Tip | `h`, `p`, `board`, `steps` |
 | Thu | `thu` | Fake Fact of the Day | something everyone believes that is not true. `h` states it, `p` corrects it |
-| Fri | `fri` | Blonderings | Luke's thought, question or insight, in his words. `h`, `note` |
+| Fri | `fri` | Thought of the Week | Luke's thought, question or insight, in his words, up to 90 letters. `h` only |
 | Sat | `sat` | Bushcraft Bloviations | a topic from the Bushcraft USA forum. `h`, `p`, `btn`, `url` |
 | Sun | `sun` | Big Stick Day | something true about Theodore Roosevelt. `h`, `p` |
 
