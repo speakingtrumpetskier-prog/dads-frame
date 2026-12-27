@@ -85,6 +85,18 @@
    "scene": "helmet",
    "h": "Vikings wore horned helmets.",
    "p": "There is no evidence that Vikings wore horns in battle. The idea was popularized by costumes made for a Wagner opera in 1876."
+  },
+  "2027-01-02": {
+   "id": "sat",
+   "h": "Tips for tall rubber boot removal",
+   "p": "Someone on the Bushcraft USA forum can’t get their boots off. Powder, bare feet and a boot jack failed. After 30 replies, they joked about blasting one across the room with ether.",
+   "btn": "Email me the thread",
+   "url": "https://bushcraftusa.com/threads/tips-for-tall-rubber-boot-removal.410497/"
+  },
+  "2027-01-03": {
+   "id": "sun",
+   "h": "Roosevelt once shook 8,513 hands in a single day.",
+   "p": "It was the White House reception on New Year’s Day, 1907. Guinness lists it as a world record. He sped up the line by pulling people forward as he shook their hands."
   }
  }
 }
