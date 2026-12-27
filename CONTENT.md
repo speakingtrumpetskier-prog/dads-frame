@@ -1,6 +1,6 @@
 # Writing a week
 
-Add one entry per date to `days` in `content.json`, run `python3 check.py`, then commit and push. The frame picks it up within 20 minutes. Never remove the first week (Dec 25 to 31, 2026): it stands in if a date is missing.
+Add one entry per date to `days` in `content.json`, run `python3 check.py`, then commit and push. The frame picks it up within 20 minutes. Never remove the first week (Dec 25 to 31, 2026): it stands in if a date is missing. Leave every other past day in the file too: tapping the date on the frame shows the past week.
 
 Write plainly, the way a person talks. Every fact, price and link has to be checked against its source the same day. No long dashes, no surnames, no addresses, no towns. Say what happened and why it is funny or useful, without jokes that need explaining.
 
